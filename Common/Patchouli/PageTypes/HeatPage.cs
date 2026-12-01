@@ -2,7 +2,7 @@
 
 namespace Common.Patchouli
 {
-	public class HeatPage : PatchouliPage
+	public class HeatPage : PatchouliPage, ITitledEntry
 	{
 		public override string Type => "tfg:heat_recipe";
 
@@ -11,5 +11,8 @@ namespace Common.Patchouli
 
 		[JsonPropertyName("text")]
 		public string? Text { get; set; }
+
+		[JsonPropertyName("title")]
+		public string? Title { get; set; }
 	}
 }

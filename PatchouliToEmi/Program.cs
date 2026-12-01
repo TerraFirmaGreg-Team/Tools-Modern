@@ -129,7 +129,19 @@ namespace PatchouliToEmi
 					if (itemList.Count == 0)
 						continue;
 
-					sb.AppendLine($"\t\tnew FieldGuideInfoRecipe(\"{entry.FileNameWithoutExtension}/{index}\", \"{entry.Name}\", \"tfg:{entry.FileNameWithoutExtension}\", {index}, \"{entry.Icon}\",");
+					sb.Append($"\t\tnew FieldGuideInfoRecipe(\"{entry.FileNameWithoutExtension}/{index}\", ");
+					sb.Append($"\"{entry.Name}\", ");
+					if (entry.Pages[index] is ITitledEntry titledEntry)
+					{
+						sb.Append($"\"{titledEntry.Title}\", ");
+					}
+					else
+					{
+						sb.Append("\"\", ");
+					}
+					sb.Append($"\"tfg:{entry.FileNameWithoutExtension}\", ");
+					sb.Append($"{index}, ");
+					sb.AppendLine($"\"{entry.Icon}\",");
 
 					// Items first
 					sb.Append("\t\t\tnew String[] { ");

@@ -2,7 +2,7 @@
 
 namespace Common.Patchouli
 {
-	public class KnappingPage : PatchouliPage
+	public class KnappingPage : PatchouliPage, ITitledEntry
 	{
 		public override string Type => "tfg:knapping_recipe";
 

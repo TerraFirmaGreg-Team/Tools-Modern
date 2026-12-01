@@ -9,8 +9,8 @@ namespace Common.Patchouli
     /// <br></br>
     /// <a href="https://vazkiimods.github.io/Patchouli/docs/patchouli-basics/page-types/#multiblock-pages-patchoulimultiblock">Patchouli Docs</a>
     /// </summary>
-    public class MultiblockPage : PatchouliPage
-    {
+    public class MultiblockPage : PatchouliPage, ITitledEntry
+	{
         public override string Type => "patchouli:multiblock";
 
         [JsonPropertyName("name")]
@@ -30,5 +30,8 @@ namespace Common.Patchouli
 
         [JsonPropertyName("text")]
         public string? Text { get; set; }
+
+        [JsonIgnore]
+        public string? Title => Name;
     }
 }

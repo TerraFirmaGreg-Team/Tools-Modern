@@ -2,7 +2,7 @@
 
 namespace Common.Patchouli
 {
-	public class GlassworkingPage : PatchouliPage
+	public class GlassworkingPage : PatchouliPage, ITitledEntry
 	{
 		public override string Type => "tfg:glassworking_recipe";
 

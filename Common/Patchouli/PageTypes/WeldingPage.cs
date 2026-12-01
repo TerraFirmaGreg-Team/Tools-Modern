@@ -2,7 +2,7 @@
 
 namespace Common.Patchouli
 {
-	public class WeldingPage : PatchouliPage
+	public class WeldingPage : PatchouliPage, ITitledEntry
 	{
 		public override string Type => "tfg:welding_recipe";
 

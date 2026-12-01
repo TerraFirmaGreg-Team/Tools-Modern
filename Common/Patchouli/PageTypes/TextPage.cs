@@ -7,8 +7,8 @@ namespace Common.Patchouli
     /// <para></para>
     /// <a href="https://vazkiimods.github.io/Patchouli/docs/patchouli-basics/page-types/#text-pages-patchoulitext">Patchouli Docs</a>
     /// </summary>
-    public class TextPage : PatchouliPage
-    {
+    public class TextPage : PatchouliPage, ITitledEntry
+	{
         public override string Type => "patchouli:text";
 
         [JsonPropertyName("text")]

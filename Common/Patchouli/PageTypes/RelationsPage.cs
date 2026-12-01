@@ -7,8 +7,8 @@ namespace Common.Patchouli
     /// <para></para>
     /// <a href="https://vazkiimods.github.io/Patchouli/docs/patchouli-basics/page-types/#relations-pages-patchoulirelations">Patchouli Docs</a>
     /// </summary>
-    public class RelationsPage : PatchouliPage
-    {
+    public class RelationsPage : PatchouliPage, ITitledEntry
+	{
         public override string Type => "patchouli:relations";
 
         [JsonPropertyName("entries")]

@@ -2,7 +2,7 @@
 
 namespace Common.Patchouli
 {
-	public class DryingPage : PatchouliPage
+	public class DryingPage : PatchouliPage, ITitledEntry
 	{
 		public override string Type => "tfg:drying_recipe";
 

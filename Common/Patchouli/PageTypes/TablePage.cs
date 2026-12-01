@@ -2,7 +2,7 @@
 
 namespace Common.Patchouli
 {
-	public class TablePage : PatchouliPage
+	public class TablePage : PatchouliPage, ITitledEntry
 	{
 		public override string Type => "tfg:table";
 

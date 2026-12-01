@@ -7,8 +7,8 @@ namespace Common.Patchouli
     /// <para></para>
     /// <a href="https://vazkiimods.github.io/Patchouli/docs/patchouli-basics/page-types/#spotlight-pages-patchoulispotlight">Patchouli Docs</a>
     /// </summary>
-    public class SpotlightPage : PatchouliPage
-    {
+    public class SpotlightPage : PatchouliPage, ITitledEntry
+	{
         public override string Type => "patchouli:spotlight";
 
         [JsonPropertyName("item")]

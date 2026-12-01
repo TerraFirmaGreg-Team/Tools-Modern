@@ -2,7 +2,7 @@
 
 namespace Common.Patchouli
 {
-	public class AnvilPage : PatchouliPage
+	public class AnvilPage : PatchouliPage, ITitledEntry
 	{
 		public override string Type => "tfg:anvil_recipe";
 

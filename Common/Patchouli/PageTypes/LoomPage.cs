@@ -2,7 +2,7 @@
 
 namespace Common.Patchouli
 {
-	public class LoomPage : PatchouliPage
+	public class LoomPage : PatchouliPage, ITitledEntry
 	{
 		public override string Type => "tfg:loom_recipe";
 

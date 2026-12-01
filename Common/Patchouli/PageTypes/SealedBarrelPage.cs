@@ -2,7 +2,7 @@
 
 namespace Common.Patchouli
 {
-	public class SealedBarrelPage : PatchouliPage
+	public class SealedBarrelPage : PatchouliPage, ITitledEntry
 	{
 		public override string Type => "tfg:sealed_barrel_recipe";
 

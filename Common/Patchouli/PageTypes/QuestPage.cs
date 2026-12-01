@@ -7,8 +7,8 @@ namespace Common.Patchouli
     /// <para></para>
     /// <a href="https://vazkiimods.github.io/Patchouli/docs/patchouli-basics/page-types/#quest-pages-patchouliquest">Patchouli Docs</a>
     /// </summary>
-    public class QuestPage : PatchouliPage
-    {
+    public class QuestPage : PatchouliPage, ITitledEntry
+	{
         public override string Type => "patchouli:quest";
 
         [JsonPropertyName("trigger")]

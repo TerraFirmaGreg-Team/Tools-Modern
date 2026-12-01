@@ -2,7 +2,7 @@
 
 namespace Common.Patchouli
 {
-	public class QuernPage : PatchouliPage
+	public class QuernPage : PatchouliPage, ITitledEntry
 	{
 		public override string Type => "tfg:quern_recipe";
 

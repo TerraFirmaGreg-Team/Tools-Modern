@@ -2,7 +2,7 @@
 
 namespace Common.Patchouli
 {
-	public class SmokingPage : PatchouliPage
+	public class SmokingPage : PatchouliPage, ITitledEntry
 	{
 		public override string Type => "tfg:smoking_recipe";
 

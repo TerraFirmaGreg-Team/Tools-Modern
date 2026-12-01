@@ -7,8 +7,8 @@ namespace Common.Patchouli
     /// <para></para>
     /// <a href="https://vazkiimods.github.io/Patchouli/docs/patchouli-basics/page-types/#smelting-recipe-pages-patchoulismelting">Patchouli Docs</a>
     /// </summary>
-    public class SmeltingPage : PatchouliPage
-    {
+    public class SmeltingPage : PatchouliPage, ITitledEntry
+	{
         public override string Type => "patchouli:smelting";
 
         [JsonPropertyName("recipe")]

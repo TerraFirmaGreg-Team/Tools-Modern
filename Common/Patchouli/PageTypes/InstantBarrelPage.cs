@@ -2,7 +2,7 @@
 
 namespace Common.Patchouli
 {
-	public class InstantBarrelPage : PatchouliPage
+	public class InstantBarrelPage : PatchouliPage, ITitledEntry
 	{
 		public override string Type => "tfg:instant_barrel_recipe";
 

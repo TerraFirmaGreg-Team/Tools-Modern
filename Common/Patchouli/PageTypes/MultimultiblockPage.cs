@@ -2,7 +2,7 @@
 
 namespace Common.Patchouli
 {
-	public class MultimultiblockPage : PatchouliPage
+	public class MultimultiblockPage : PatchouliPage, ITitledEntry
 	{
 		public override string Type => "tfg:multimultiblock";
 
@@ -14,5 +14,11 @@ namespace Common.Patchouli
 
 		[JsonPropertyName("text")]
 		public string? Text { get; set; }
+
+		[JsonPropertyName("name")]
+		public string? Name { get; set; }
+
+		[JsonIgnore]
+		public string? Title => Name;
 	}
 }

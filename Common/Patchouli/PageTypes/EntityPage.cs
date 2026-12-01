@@ -7,8 +7,8 @@ namespace Common.Patchouli
     /// <para></para>
     /// <a href="https://vazkiimods.github.io/Patchouli/docs/patchouli-basics/page-types/#entity-pages-patchoulientity">Patchouli Docs</a>
     /// </summary>
-    public class EntityPage : PatchouliPage
-    {
+    public class EntityPage : PatchouliPage, ITitledEntry
+	{
         public override string Type => "patchouli:entity";
 
         [JsonPropertyName("entity")]
@@ -31,5 +31,8 @@ namespace Common.Patchouli
 
         [JsonPropertyName("text")]
         public string? Text { get; set; }
+
+        [JsonIgnore]
+        public string? Title => Name;
     }
 }

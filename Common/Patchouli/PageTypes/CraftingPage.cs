@@ -7,8 +7,8 @@ namespace Common.Patchouli
     /// <para></para>
     /// <a href="https://vazkiimods.github.io/Patchouli/docs/patchouli-basics/page-types#crafting-recipe-pages-patchoulicrafting">Patchouli Docs</a>
     /// </summary>
-    public class CraftingPage : PatchouliPage
-    {
+    public class CraftingPage : PatchouliPage, ITitledEntry
+	{
         public override string Type => "patchouli:crafting";
 
         [JsonPropertyName("recipe")]
