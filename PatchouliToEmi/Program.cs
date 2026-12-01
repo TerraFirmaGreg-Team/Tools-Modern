@@ -98,8 +98,8 @@ namespace PatchouliToEmi
 
 			ConsoleLogHelper.WriteLine("===============================", LogLevel.Info);
 
-			ConsoleLogHelper.WriteLine($"Total entries: {entries.Sum(e => e.Value.Count)}", LogLevel.Info);
-			ConsoleLogHelper.WriteLine($"Unique entries: {entries.Count}", LogLevel.Info);
+			ConsoleLogHelper.WriteLine($"Total entries: {entries.SelectMany(e => e.Value).Sum(e => e.Value.Count)}", LogLevel.Info);
+			ConsoleLogHelper.WriteLine($"Unique entries: {entries.Sum(e => e.Value.Count)}", LogLevel.Info);
 
 			ExportToEmi(entries);
 		}
